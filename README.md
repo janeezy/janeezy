@@ -1,46 +1,32 @@
-<div align="center">
+# Jane Duru
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B5C7D,100:C67B5C&height=170&section=header&text=Jane%20Duru&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20Product%20Builder&descAlignY=58&descSize=16" width="100%" />
+**Software engineer & product designer · Co-founder at Zemio Labs · Lisbon**
 
-### I build software and products.
+I’ve worked in sales and customer support since 2017 and software engineering since 2022. I build web and mobile apps, automate the work between teams and write the guides people reach for when something breaks.
 
-Turning real problems into useful products.
+[**See my work**](https://www.janeduru.site/#studio) · [**Hire me on Fiverr**](https://www.fiverr.com/janeezy1) · [Book a call](https://www.janeduru.site/#contact) · [LinkedIn](https://www.linkedin.com/in/janeezy) · [Read my writing](https://www.janeduru.site/#writing)
 
-<br/>
+## Try a mobile app
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+[![Pocket Ledger tracks spending, Daybreak books wellness visits and Form and Field sells homeware](images/mobile-apps.jpg)](https://www.janeduru.site/#studio-mobile)
 
-<br/><br/>
+[**Pocket Ledger**](https://www.janeduru.site/#studio-pocket) · [**Daybreak**](https://www.janeduru.site/#studio-daybreak) · [**Form & Field**](https://www.janeduru.site/#studio-form-field) · [Design an app screenshot](https://www.janeduru.site/#studio-design)
 
-### Currently building
+## What happens when something goes wrong?
 
-🔥 **AfterFight** — helping people reconnect after conflict.
+| The problem | Try the workflow |
+| --- | --- |
+| A customer paid. The shop still says pending. | [Trace a payment](https://www.janeduru.site/demos/index.html#trace) and [check the warehouse records](https://www.janeduru.site/demos/index.html#orders). |
+| One enquiry triggered two sales alerts. | [Test duplicate handling](https://www.janeduru.site/demos/index.html#relay) or [watch the 24-second explainer](https://www.janeduru.site/demos/index.html#video). |
+| Your contact wants to buy but someone else approves the budget. | [Try a discovery call and draft the follow-up](https://www.janeduru.site/mobile/sales/index.html). |
+| A new teammate cannot sign in. | [Compare a help article, a support runbook and a customer reply](https://www.janeduru.site/mobile/support/index.html). |
 
-🧩 **The Riddle Playground** — building an animated interactive riddle game with Big Head and Side Eye (in development).
+[**All 16 projects, working demos and source code →**](https://github.com/janeezy/React-Portfolio#readme)
 
-<br/>
+## What we’re building at Zemio Labs
 
-Most of my active work lives in private repositories.
+[The Riddle Playground](https://www.janeduru.site/#products-riddle) is live. Our next product, [AfterFight](https://www.janeduru.site/#products-afterfight), helps couples come back to a difficult conversation.
 
-<br/>
+We’re also exploring [Runveriq](https://www.janeduru.site/#products-runveriq) for tracking AI coding costs, [everyday translation](https://www.janeduru.site/#products-translator) and an app for [I Affirm It Now](https://www.janeduru.site/#products-affirm). [See the product roadmap and past releases](https://github.com/janeezy/React-Portfolio#products).
 
-<a href="https://www.janeduru.site/">
-  <img src="https://img.shields.io/badge/Portfolio-C67B5C?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/janeezy">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-Software Engineer · Product Builder · Co-founder @ **Zemio Labs**
-Lisbon 🇵🇹
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C67B5C,100:7B5C7D&height=90&section=footer" width="100%" />
-
-</div>
+**Tools I work with** · TypeScript, JavaScript, React, React Native, Expo, Next.js, NestJS, PostgreSQL, APIs, webhooks and Jest.
